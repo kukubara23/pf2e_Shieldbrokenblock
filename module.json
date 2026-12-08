@@ -1,0 +1,33 @@
+{
+  "id": "pf2e-broken-shields",
+  "title": "PF2e Broken Shields",
+  "description": "Raise a broken shield for an optional +1 circumstance bonus to AC and continue using Shield Block until the shield is destroyed.",
+  "version": "2.0.0",
+  "authors": [
+    {
+      "name": "Codex"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.361",
+    "verified": "14.370",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.7.1",
+          "verified": "8.7.1",
+          "maximum": "8.7.1"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "broken-shields.mjs"
+  ],
+  "type": "module"
+}
